@@ -18,3 +18,4 @@ A Weboldal alapvetően 3 Fő oldalból áll:
 - A lekérdezett adatokat Chart.js javascript extension segítségével diagramokká alakítjuk. Ezeket a scripteket a html file meghívja, így a Weboldalon is megjelenik. A megfelelő tagek segítségével pedig esztétikusan tagoltá válik.
 - A Weboldal alján linkeltem a github oldalt a könnyű elérés érdekében.
 - A design reaktív, így a legtöbb nagy felbontású okostelefon képernyőjén is gond nélkül megtekinthető, és használható, valamint a különböző ablakméretekhez is alkalmazkodik
+- A jól olvasható, és felhasználóbarát szövegek érdekében sans sherif fontot használtam.
