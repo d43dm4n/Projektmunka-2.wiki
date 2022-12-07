@@ -1,1 +1,6 @@
-Welcome to the Projektmunka-2 wiki!
+# A Projekthez készült rövid dokumentáció
+
+### Tartalom a jobb oldali oldalsávban megtalálható
+
+
+
