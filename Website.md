@@ -18,11 +18,11 @@ A Weboldal alapvetően 3 Fő oldalból áll:
 - A weboldal szöveges formázásához html-t használtam. 
      HTML5-ös szabványt alkalmazva.
 
-- A html alapot egy css file-al formáztam. Minden részéhez ugyanazt a css filet használtam az egységes design kialakítása érdekében.
+- A html alapot egy css file-al formáztam. Minden részéhez ugyanazt a css filet használtam az egységes design kialakítása érdekében. Elérési útvonal: Website/
 
 - A weboldalt a www.000webhost.com -on hostoltam, mert itt a mögöttes SQL adatbázist is fel lehetett építeni ingyen. Itt a weboldal http és https alapon is elérhető, de célszerű a https-t választani a javascript diagramok megfelelő megjelenése érdekében.
 
-- Az ardunio-tól származó adatokat egy php script küldi tovább a mysql adatbázisnak. Http Post request segítségével, Az esköz authentikációját pedig egy php-arduino oldalon is egyező api key ami biztosítja.
+- Az ardunio-tól származó adatokat egy php script küldi tovább a mysql adatbázisnak. Http Post request segítségével, Az esköz authentikációját pedig egy php-arduino oldalon is egyező api key ami biztosítja. Elérési útvonal: Website/php/
 
 - Az adatbázisból a lekérdezést ugyanígy php scriptek hajtják végre. Ezek a scriptek a Website/php/data mappában találhatóak.
 
