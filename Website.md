@@ -30,6 +30,6 @@ A Weboldal alapvetően 3 Fő oldalból áll:
 
 - A Weboldal alján linkeltem a github oldalt a könnyű elérés érdekében.
  
-- A design reaktív, így a legtöbb nagy felbontású okostelefon képernyőjén gond nélkül megtekinthető, és használható, valamint a különböző ablakméretekhez is alkalmazkodik Minimélis ablak szélesség : 300 pixel.
+- A design reaktív, így a legtöbb nagy felbontású okostelefon képernyőjén gond nélkül megtekinthető, és használható, valamint a különböző ablakméretekhez is alkalmazkodik Minimális ablak szélesség : 300 pixel.
 
 - A jól olvasható, és felhasználóbarát szövegek érdekében sans sherif fontot használtam.
