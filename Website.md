@@ -16,6 +16,8 @@ A Weboldal alapvetően 3 Fő oldalból áll:
 - Az e-mail cím, ahol a csapat tagjait el lehet érni.
 ## Technikai háttér
 - A weboldal szöveges formázásához html-t használtam. 
+
+
      HTML5-ös szabványt alkalmazva.
 
 - A html alapot egy css file-al formáztam. Minden részéhez ugyanazt a css filet használtam az egységes design kialakítása érdekében. Elérési útvonal: Website/
@@ -33,3 +35,19 @@ A Weboldal alapvetően 3 Fő oldalból áll:
 - A design reaktív, így a legtöbb nagy felbontású okostelefon képernyőjén gond nélkül megtekinthető, és használható, valamint a különböző ablakméretekhez is alkalmazkodik Minimális ablak szélesség : 300 pixel.
 
 - A jól olvasható, és felhasználóbarát szövegek érdekében sans sherif fontot használtam.
+
+### Felhasznált színek
+- snow
+- lightcyan
+- lavander
+- whitesmoke
+- dodgerblue
+- azure
+- lightblue
+- red
+- paleturquoise
+- lightskyblue
+- steelblue
+- blueviolet
+- aquamarine
+- aliceblue
